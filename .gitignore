@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+
+# Local runtime stores (never commit)
+index_store.json
+keywords.json
+keywords_*.json
+db_*.json
+identity_*.json
+
+# Test binary not shipped to npm
+dist/test.js

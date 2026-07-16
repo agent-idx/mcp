@@ -1,0 +1,12 @@
+src/
+tsconfig.json
+*.ts
+test.ts
+dist/test.js
+index_store.json
+keywords.json
+keywords_*.json
+db_publisher.json
+db_searcher.json
+.env
+.env.*
